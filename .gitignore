@@ -1,0 +1,36 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+
+# virtual env
+.venv/
+venv/
+
+# local env files
+.env
+.env.*
+
+# OS cruft
+.DS_Store
+Thumbs.db
+
+# IDEs
+.vscode/
+.idea/
+
+# build / dist
+build/
+dist/
+*.egg-info/
+
+# logs
+*.log
+
+# pytest
+.pytest_cache/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# misc
+*.tmp
