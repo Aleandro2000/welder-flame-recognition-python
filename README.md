@@ -25,8 +25,6 @@ overexposed white, so we filter high luminosity pixels.
 
     opencv-python==4.10.0.84
     numpy==2.1.1
-    fastapi==0.115.0
-    uvicorn==0.30.6
 
 Install:
 
